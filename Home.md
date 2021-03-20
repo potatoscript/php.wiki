@@ -1,4 +1,8 @@
 # PHP Tutorial List:
-| No | Title    | Remark  |
-| ---:|-------------| -----|
-| 1  | | |
+| Title    | Remark  |
+| -------------| -----|
+| Error message hide |`error_reporting(0);` |
+| Get IP address |`$ip = $_SERVER['REMOTE_ADDR'];` |
+| Get USER Computer name |`$name = GetHostByAddr[$_SERVER['REMOTE_ADDR']);` |
+| Get USER IP address |`$ip = GetHostByName['REMOTE_ADDR'];` |
+| [String](https://github.com/potatoscript/php/wiki/String) |  |
