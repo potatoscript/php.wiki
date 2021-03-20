@@ -3,6 +3,7 @@
 | -------------| -----|
 | [Array](https://github.com/potatoscript/php/wiki/Array) |  |
 | Error message hide |`error_reporting(0);` |
+| [File](https://github.com/potatoscript/php/wiki/File) |  |
 | Get IP address |`$ip = $_SERVER['REMOTE_ADDR'];` |
 | Get USER Computer name |`$name = GetHostByAddr[$_SERVER['REMOTE_ADDR']);` |
 | Get USER IP address |`$ip = GetHostByName['REMOTE_ADDR'];` |
