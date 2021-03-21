@@ -1,6 +1,6 @@
 # Number
 
-* (Check for integer)[#Check-for-integer]
+* [Check for integer](#Check-for-integer)
 
 # Check-for-integer
 - to check if your variable is an integer or a string containing a integer
@@ -11,4 +11,4 @@
       //code block
    }
 ```
-#### (home)[#Number]
+#### [home](#Number)
