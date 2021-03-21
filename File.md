@@ -20,7 +20,7 @@
 - __FUNCTION__ : The function name
 - __CLASS__    : The class name, included the namespace it was declared in (Foo\Bar) 
 ##### [home](#File) 
-#JSON-Write-Read
+# JSON-Write-Read
 ```php
    header('Content-Type:application/json');
    $content = "../../apps/".$_POST["file"];
