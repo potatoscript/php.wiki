@@ -8,5 +8,6 @@
 | Get IP address |`$ip = $_SERVER['REMOTE_ADDR'];` |
 | Get USER Computer name |`$name = GetHostByAddr[$_SERVER['REMOTE_ADDR']);` |
 | Get USER IP address |`$ip = GetHostByName['REMOTE_ADDR'];` |
+| [MySQL](https://github.com/potatoscript/php/wiki/MySQL) ||
 | [Number](https://github.com/potatoscript/php/wiki/Number) |  |
 | [String](https://github.com/potatoscript/php/wiki/String) |  |
