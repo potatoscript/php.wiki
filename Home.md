@@ -12,3 +12,4 @@
 | [MySQL](https://github.com/potatoscript/php/wiki/MySQL) ||
 | [Number](https://github.com/potatoscript/php/wiki/Number) |  |
 | [String](https://github.com/potatoscript/php/wiki/String) |  |
+| [Style Layout Customization](https://github.com/potatoscript/php/wiki/Style-Layout) |  |
