@@ -2,6 +2,7 @@
 | Title    | Remark  |
 | -------------| -----|
 | [Array](https://github.com/potatoscript/php/wiki/Array) |  |
+|[Date](https://github.com/potatoscript/php/wiki/Date)||
 | Encoding |`mb_convert_encoding($_POST["kanji"],"EUC","UTF-8");` |
 | Error message hide |`error_reporting(0);` |
 | [File](https://github.com/potatoscript/php/wiki/File) |  |
