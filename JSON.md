@@ -1,6 +1,3 @@
-Here is the **"JSON in PHP"** section for your tutorial:  
-
-```markdown
 # JSON in PHP
 
 ## Overview
